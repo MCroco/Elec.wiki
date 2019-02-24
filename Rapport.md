@@ -44,10 +44,10 @@ Le lien entre l’application JAVA et le PIC pose encore quelques soucis lorsqu�
 # Répartition du travail au sein du groupe
 
 En tenant compte que notre but est un apprentissage complet pour tous les membres du groupe, nous avons essayé de faire ensemble la plupart des taches. Pour garder l’ordre dans le groupe, chaque partie du projet a eu un gérant. Voici la liste des gérants par sujet :
-Schéma Proteus : MIRICA Constantin - BOUSSAKLATAN Hymed
-Schéma Eagle : NDAMTANG Manuelle – MIRICA Constantin
-Programmation PIC : BOUSSAKLATAN Hymed
-Java : MOSTIN Ambroise
+* Schéma Proteus : MIRICA Constantin - BOUSSAKLATAN Hymed
+* Schéma Eagle : NDAMTANG Manuelle – MIRICA Constantin
+* Programmation PIC : BOUSSAKLATAN Hymed
+* Java : MOSTIN Ambroise
 Documents et mise en place des outils : MIRICA Constantin
 
 ## Planning & échéances
