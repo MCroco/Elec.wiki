@@ -35,7 +35,8 @@ o	Sonde de cuisine
 
 ## Etat d’avancement de la simulation 
 
-	En ce moment notre simulation fonctionne et notre interface utilisateur JAVA, commence à prendre forme aussi.
+
+En ce moment notre simulation fonctionne et notre interface utilisateur JAVA, commence à prendre forme aussi.
 Etat d’avancement de la programmation
 
 Le lien entre l’application JAVA et le PIC pose encore quelques soucis lorsqu’on envoie des données, mais normalement nous sommes dans les délais attendus.
